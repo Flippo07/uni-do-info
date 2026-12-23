@@ -7,7 +7,7 @@
 <meta name="description" content="Uni Do: Stundenplan, Prüfungen, Noten und Aufgaben in einer App – übersichtlich, aufgeräumt und kostenlos.">
 <link rel="icon" href="img/logo.svg">
 <style>
-  body{margin:0}
+  html,body{margin:0;background:#000000}
   a{color:#0071e3;text-decoration:none}
   a:hover{color:#2f9bff}
   .udbtn{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:980px;font-size:17px;font-weight:500;cursor:pointer;border:none}
@@ -20,6 +20,13 @@
   @media (max-width:760px){
     h1{font-size:40px!important}
     #features > div{grid-template-columns:1fr!important}
+  }
+  @media (max-width:640px){
+    .ud-shot{transform:none !important}
+    .ud-shot-a,.ud-shot-b,.ud-shot-c{margin-right:-10px !important}
+    .ud-shot-d{margin-left:-10px !important}
+    .ud-cap-a,.ud-cap-b,.ud-cap-c{margin-right:-10px !important}
+    .ud-cap-d{margin-left:-10px !important}
   }
 </style>
 </head>
@@ -51,16 +58,16 @@
     <span style="font-size:15px;font-weight:600;color:#0071e3">Mehr als ein Kalender</span>
     <h2 style="margin:10px 0 60px;font-size:36px;font-weight:600;letter-spacing:-0.01em">Jede Ansicht an ihrem Platz</h2>
     <div style="display:flex;align-items:flex-end;justify-content:center">
-      <img src="img/aufgaben.png" alt="Aufgaben-Ansicht in Uni Do" style="position:relative;z-index:1;width:230px;max-width:30vw;height:auto;border-radius:34px;border:1px solid rgba(245,245,247,0.1);box-shadow:0 30px 60px rgba(0,0,0,0.5);transform:rotate(-7deg) translateY(14px);margin-right:-34px">
-      <img src="img/heute.png" alt="Heute-Ansicht in Uni Do mit Begrüßung, nächstem Kurs und offenen Aufgaben" style="position:relative;z-index:2;width:256px;max-width:33vw;height:auto;border-radius:36px;border:1px solid rgba(245,245,247,0.14);box-shadow:0 40px 90px rgba(0,0,0,0.6);transform:rotate(-2deg) translateY(2px);margin-right:-34px">
-      <img src="img/plan.png" alt="Stundenplan-Ansicht in Uni Do mit farbig markierten Modulen" style="position:relative;z-index:2;width:256px;max-width:33vw;height:auto;border-radius:36px;border:1px solid rgba(245,245,247,0.14);box-shadow:0 40px 90px rgba(0,0,0,0.6);transform:rotate(2deg) translateY(2px);margin-right:-34px">
-      <img src="img/pruefungen.png" alt="Prüfungen-Ansicht in Uni Do mit Notenschnitt und ECTS-Fortschritt" style="position:relative;z-index:1;width:230px;max-width:30vw;height:auto;border-radius:34px;border:1px solid rgba(245,245,247,0.1);box-shadow:0 30px 60px rgba(0,0,0,0.5);transform:rotate(7deg) translateY(14px);margin-left:-34px">
+      <img class="ud-shot ud-shot-a" src="img/aufgaben.png" alt="Aufgaben-Ansicht in Uni Do" style="position:relative;z-index:1;width:230px;max-width:30vw;height:auto;border-radius:34px;border:1px solid rgba(245,245,247,0.1);box-shadow:0 30px 60px rgba(0,0,0,0.5);transform:rotate(-7deg) translateY(14px);margin-right:-34px">
+      <img class="ud-shot ud-shot-b" src="img/heute.png" alt="Heute-Ansicht in Uni Do mit Begrüßung, nächstem Kurs und offenen Aufgaben" style="position:relative;z-index:2;width:256px;max-width:33vw;height:auto;border-radius:36px;border:1px solid rgba(245,245,247,0.14);box-shadow:0 40px 90px rgba(0,0,0,0.6);transform:rotate(-2deg) translateY(2px);margin-right:-34px">
+      <img class="ud-shot ud-shot-c" src="img/plan.png" alt="Stundenplan-Ansicht in Uni Do mit farbig markierten Modulen" style="position:relative;z-index:2;width:256px;max-width:33vw;height:auto;border-radius:36px;border:1px solid rgba(245,245,247,0.14);box-shadow:0 40px 90px rgba(0,0,0,0.6);transform:rotate(2deg) translateY(2px);margin-right:-34px">
+      <img class="ud-shot ud-shot-d" src="img/pruefungen.png" alt="Prüfungen-Ansicht in Uni Do mit Notenschnitt und ECTS-Fortschritt" style="position:relative;z-index:1;width:230px;max-width:30vw;height:auto;border-radius:34px;border:1px solid rgba(245,245,247,0.1);box-shadow:0 30px 60px rgba(0,0,0,0.5);transform:rotate(7deg) translateY(14px);margin-left:-34px">
     </div>
     <div style="display:flex;justify-content:center;gap:0;margin-top:28px;font-size:13px;color:#86868b">
-      <span style="width:230px;max-width:30vw;margin-right:-34px">Aufgaben</span>
-      <span style="width:256px;max-width:33vw;font-weight:600;color:#f5f5f7;margin-right:-34px">Heute</span>
-      <span style="width:256px;max-width:33vw;font-weight:600;color:#f5f5f7">Plan</span>
-      <span style="width:230px;max-width:30vw;margin-left:-34px">Prüfungen &amp; Noten</span>
+      <span class="ud-cap ud-cap-a" style="width:230px;max-width:30vw;margin-right:-34px">Aufgaben</span>
+      <span class="ud-cap ud-cap-b" style="width:256px;max-width:33vw;font-weight:600;color:#f5f5f7;margin-right:-34px">Heute</span>
+      <span class="ud-cap ud-cap-c" style="width:256px;max-width:33vw;font-weight:600;color:#f5f5f7">Plan</span>
+      <span class="ud-cap ud-cap-d" style="width:230px;max-width:30vw;margin-left:-34px">Prüfungen &amp; Noten</span>
     </div>
   </section>
 
